@@ -1,0 +1,26 @@
+.center_image {
+  margin-top: 25%;
+  margin-left: 35%;
+  margin-right: 35%;
+  page-break-inside: avoid;
+  text-align: center;
+  width: 30%;
+}
+
+@supports (display: flex) {
+  .center_image {
+    height: 96%;
+    height: 96vh;
+    margin-top: 0px !important;
+    text-align: center;
+    display: -webkit-flex;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .center_image img, figure {
+    margin-top: -60px;
+  }
+}
+
