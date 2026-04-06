@@ -1,9 +1,10 @@
 gnome
 gnome-tweaks
 gnome-software-packagekit-plugin
-geary
 libappindicator-gtk3
+adw-gtk-theme
 
+geary
 firefox
 lollypop
 foliate
