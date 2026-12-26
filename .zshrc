@@ -101,6 +101,9 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
+# Exclude commands that begin with space from history
+HIST_IGNORE_SPACE="true"
+
 # Source aliases from .bash_aliases file
 if [[ -s ".bash_aliases" ]]; then
     source .bash_aliases
