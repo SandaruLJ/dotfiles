@@ -105,11 +105,11 @@ source $ZSH/oh-my-zsh.sh
 HIST_IGNORE_SPACE="true"
 
 # Source aliases from .bash_aliases file
-if [[ -s ".bash_aliases" ]]; then
-    source .bash_aliases
+if [[ -s "$HOME/.bash_aliases" ]]; then
+    source ~/.bash_aliases
 fi
 
 # Source temporary aliases from .bash_aliases_tmp file
-if [[ -s ".bash_aliases_tmp" ]]; then
-    source .bash_aliases_tmp
+if [[ -s "$HOME/.bash_aliases_tmp" ]]; then
+    source ~/.bash_aliases_tmp
 fi
